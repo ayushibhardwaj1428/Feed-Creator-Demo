@@ -37,7 +37,7 @@ const Header: React.FC = () => {
           <span>foo-rum</span>
         </NavLink>
         {!user ? (
-          <button className="btn btn--ghost login-link" onClick={() => goAuth('/signin')}>Login</button>
+         <div className="row">  <button className="btn btn--ghost login-link" onClick={() => goAuth('/signin')}>Login</button> <button className="btn btn--ghost login-link" onClick={() => goAuth('/signup')}>Sign up</button> </div>
         ) : (
           <div className="row">
             <span className="muted">Hi, {user.name}</span>

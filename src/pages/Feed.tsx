@@ -8,8 +8,7 @@ import PostCard from '../components/PostCard'
 import Skeleton from '../components/Skeleton'
 
 const FeedInner: React.FC = () => {
-  const { user } = useAuth()
-  const { open } = useAuthModal()
+ 
   const { posts } = usePosts()
   const [loading, setLoading] = useState(true)
 
@@ -18,12 +17,6 @@ const FeedInner: React.FC = () => {
     return () => clearTimeout(t)
   }, [])
 
-  // const onInteract = () => {
-  //   if (!user) { open('signin'); return }
-  //   alert('Function not implemented')
-  // }
-
-  console.log('Rendering Feed with posts:', posts)
 
   return (
     <div className="feed-stack">
